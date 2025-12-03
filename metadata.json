@@ -1,0 +1,5 @@
+{
+  "name": "Clash X Pro Web",
+  "description": "A macOS-inspired Clash client dashboard for managing proxy profiles and visualizing traffic, powered by Gemini for intelligent config analysis.",
+  "requestFramePermissions": []
+}
